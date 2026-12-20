@@ -1,0 +1,1 @@
+var e={52001:[[`09-08`,`Día de Nuestra Señora la Virgen de la Victoria`],[`09-17`,`Día de Melilla`]]};export{e as default};
